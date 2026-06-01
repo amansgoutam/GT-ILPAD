@@ -1,0 +1,26 @@
+# Secrets
+KEY.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Data Files (Exclude heavy dataset files, keep only evaluation configs)
+*.csv
+*.parquet
+*.jsonl
+
+# Re-include specific compiled benchmark spreadsheet & checkpoints if needed, but exclude the huge datasets
+!results/ILPAD_evaluation_results.csv
+!results/ILPAD_evaluation_results.xlsx
+!ILPAD_evaluation_sample.parquet
+!ILPAD_evaluation_sample.csv
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
